@@ -1,0 +1,32 @@
+:root{color-scheme:dark;--bg:#101113;--side:#151619;--surface:#1a1c20;--line:#2e3137;--fg:#f2f3f5;--muted:#a0a6b2;--red:#ff4850}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+button,input,textarea{font:inherit}button{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:5px;min-height:46px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+button:hover{background:var(--line)}button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button.primary,button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:var(--bg);font-weight:700}
+button:disabled{opacity:.45;cursor:default}h1{margin:0 0 22px;font-size:32px}h2{font-size:19px;font-weight:600;color:var(--fg);margin:0 0 12px}
+p{line-height:1.5}.muted{color:var(--muted)}kbd,code{font-family:ui-monospace,monospace;overflow-wrap:anywhere}.layout{display:grid;grid-template-columns:206px minmax(0,1fr);min-height:100dvh}
+aside{background:var(--side);padding:23px 18px;display:flex;flex-direction:column;gap:9px;align-items:flex-start}
+aside img{width:68px;height:68px}aside strong{font-size:24px;margin-bottom:16px}aside small{color:var(--muted);margin-top:auto}
+aside button{width:100%;text-align:left}
+section{min-width:0;padding:24px 26px}.actions,.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;margin:20px 0}
+.key-row{display:grid;grid-template-columns:minmax(108px,.75fr) minmax(0,1.25fr);align-items:center;gap:10px;margin:8px 0}.failed{color:var(--red)}.key-row input{min-width:0;width:100%}
+input:not([type="color"]):not([type="checkbox"]),textarea{border:1px solid var(--line);background:var(--bg);color:var(--fg);padding:8px;border-radius:4px}
+input[type="number"]{width:76px}input[type="color"]{width:46px;height:42px;padding:2px}
+input[type="checkbox"]{justify-self:start;width:22px;height:22px;accent-color:var(--red)}
+textarea{display:block;min-width:min(420px,70vw);min-height:110px;margin-bottom:12px}
+.work{display:flex;flex-direction:column;height:100dvh}.toolbar{background:var(--side);padding:8px;border-bottom:1px solid var(--line)}.canvas-space{flex:1;overflow:auto;background:#111214}
+canvas{display:block;touch-action:none}.canvas-space canvas{cursor:crosshair}.tip{padding:8px 12px;color:var(--muted);background:var(--side)}
+.picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}.picker button{min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:left}.picker img{width:100%;height:91px;object-fit:contain;display:block;background:#101113;margin-bottom:7px}
+.overlay{position:fixed;inset:0;cursor:crosshair}.overlay canvas{width:100%;height:100%}.hud{pointer-events:none;position:absolute;top:25px;left:24px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px 16px}.hud canvas{width:90px;height:90px;image-rendering:pixelated;margin-top:8px}
+.pinned{flex:1;min-height:0;display:grid;place-items:center;overflow:hidden;background:#111214;-webkit-app-region:drag;cursor:move}.pinned img{width:100%;height:100%;min-height:0;object-fit:contain;pointer-events:none}
+.swatch{display:inline-block;width:82px;height:46px;border:1px solid var(--line);border-radius:6px;vertical-align:middle;margin-right:12px}
+.history-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:14px}.history-list{display:grid;gap:6px;max-height:320px;overflow:auto;align-content:start}
+.history-list button{white-space:normal;overflow-wrap:anywhere;text-align:left}
+.preview{width:100%;height:180px;object-fit:contain;background:var(--bg)}
+#message{position:fixed;right:12px;bottom:12px;max-width:calc(100vw - 24px);padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+@media(max-width:680px){
+  .layout{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  aside{flex-direction:row;flex-wrap:wrap;align-items:center;padding:14px 18px}
+  aside img{width:44px;height:44px}aside strong{margin:0 12px 0 0}aside small{display:none}
+  aside button{width:auto}section{padding:20px 18px}
+}

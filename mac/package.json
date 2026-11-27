@@ -1,0 +1,9 @@
+{
+  "name": "tomopaste",
+  "productName": "TOMOpaste",
+  "version": "2.0.0",
+  "description": "Screenshot, annotate and pin",
+  "license": "MIT",
+  "main": "main.js",
+  "private": true
+}
